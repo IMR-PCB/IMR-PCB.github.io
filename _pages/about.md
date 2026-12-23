@@ -21,6 +21,7 @@ Dr. Guo engages in frontier theoretical research in areas such as human behavior
 
 News (last three years)
 ======
+* 2026.12 Dr. Guo was awarded **<span style="color:red">"Kaiyuan Top Ten Teachers (凯原十佳教师)"</span>** of Shanghai Jiao Tong University!
 * 2026.12 Our paper was accepted by **Biomedical Signal Processing and Control!**
 * 2026.12 Our collaboration paper was accepted by **IEEE Transactions on Industrial Informatics!**
 * 2026.10 Our paper was accepted by **Advanced Robotics Research!**
