@@ -21,6 +21,9 @@ Dr. Guo engages in frontier theoretical research in areas such as human behavior
 
 News (last three years)
 ======
+* 2026.12 Our paper was accepted by **Biomedical Signal Processing and Control!**
+* 2026.12 Our collaboration paper was accepted by **IEEE Transactions on Industrial Informatics!**
+* 2026.10 Our paper was accepted by **Advanced Robotics Research!**
 * 2026.09 Our paper was accepted by **<span style="color:red">Nature Communications!</span>**
 * 2026.08 Our paper was accepted by **Medical Image Analysis!**
 * 2026.07 Our paper was accepted by **IEEE Transactions on Mobile Computing!**
@@ -59,9 +62,13 @@ Selected Publications
 ======
 <span style="color:blue">**2026**</span>
 
-\[55\] Yujian An\#, Jianxin Yang\#, Bingze He\#, **Yao Guo\***, Guang-Zhong Yang\*, "Learning for Microscale Mechano-Flow Co-manipulation", _**Nature Communications**_, vol. 17. pp. 11010, **2026**. [\[Paper\]](https://www.nature.com/articles/s41467-026-77746-z)[\[Code\]](https://github.com/IMR-PCB/FlowBot) (*Co-corresponding author) 
+\[57\] Yujian An\#, Jianxin Yang\#, Bingze He\#, **Yao Guo\***, Guang-Zhong Yang\*, "Learning for Microscale Mechano-Flow Co-manipulation", _**Nature Communications**_, vol. 17. pp. 11010, **2026**. [\[Paper\]](https://www.nature.com/articles/s41467-026-77746-z)[\[Code\]](https://github.com/IMR-PCB/FlowBot) (\*Co-corresponding author) 
 
-\[54\] Yuxuan Liu\#, Xinyao Zhou\#, Yating Luo, Yunfei Luan, Musen Zhang, **Yao Guo\***, Guang-Zhong Yang\*, "Surgical Instrument-Tissue Characterization via Multi-task Self-supervised Instrument Segmentation and Motion Estimation", _**Medical Image Analysis (MEDIA)**_, vol. 114, pp. 104279, **2026**. [\[Paper\]](https://www.sciencedirect.com/science/article/pii/S1361841526003488)  (*Co-corresponding author)
+\[56\] Tianshu Zhao\#, Wenbin Jiang\#, **Yao Guo\***, Qijia Zhan\*, "CLEAN: A Context-aware Layered Elimination of Artifacts and Noise Framework in Intraoperative EMG", _**Biomedical Signal Processing and Control**_, Accepted, **2026**. (\*Co-corresponding author) 
+
+\[55\] Jingsong Liu, Tianyi Cai, Yiming Zhai, Yating Luo, Ziwei Wang, **Yao Guo\***, "Adaptive Motion Scaling With Phase-and-Gaze Awareness for Laparoscopic Robotic Teleoperation", _**Advanced Robotics Research**_, p. e70195, **2026**.  [\[Paper\]](https://advanced.onlinelibrary.wiley.com/doi/10.1002/adrr.70195) (\*Corresponding author) 
+
+\[54\] Yuxuan Liu\#, Xinyao Zhou\#, Yating Luo, Yunfei Luan, Musen Zhang, **Yao Guo\***, Guang-Zhong Yang\*, "Surgical Instrument-Tissue Characterization via Multi-task Self-supervised Instrument Segmentation and Motion Estimation", _**Medical Image Analysis (MEDIA)**_, vol. 114, pp. 104279, **2026**. [\[Paper\]](https://www.sciencedirect.com/science/article/pii/S1361841526003488)  (\*Co-corresponding author)
 
 \[53\] Musen Zhang, Yuxuan Liu, Yunfei Luan, Jinkai Li, **Yao Guo\***, "Towards Robust Egocentric Object Tracking: A Plug-and-Play Trajectory-Aware Approach", _**IEEE Transactions on Mobile Computing (TMC)**_, vol. 25, no. 10, pp. 18970-18982, **2026**.  [\[Paper\]](https://ieeexplore.ieee.org/document/11592614) (\*Corresponding author) 
 
